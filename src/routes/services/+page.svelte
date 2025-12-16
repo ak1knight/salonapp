@@ -1,6 +1,13 @@
 <svelte:head>
 	<title>Services - Studio Salon</title>
 	<meta name="description" content="Explore our full range of hair services including cuts, color, styling, and treatments. Premium quality at competitive prices." />
+	
+	<!-- Cal.com embed script -->
+	<script type="text/javascript">
+		(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+		Cal("init", "women-s-haircut", {origin:"https://app.cal.com"});
+		Cal.ns["women-s-haircut"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+	</script>
 </svelte:head>
 
 <!-- Hero Section -->
@@ -31,27 +38,48 @@
 				</p>
 				
 				<div class="space-y-4 mb-8">
-					<div class="flex justify-between items-center border-b border-gray-200 pb-3">
+					<button 
+						type="button"
+						data-cal-link="alex-knight-dwybzq/women-s-haircut"
+						data-cal-namespace="women-s-haircut"
+						data-cal-config={{"layout":"month_view"}}
+						class="w-full text-left flex justify-between items-center border-b border-gray-200 pb-3 cursor-pointer hover:bg-gray-50 transition-colors px-2"
+					>
 						<div>
 							<p class="font-semibold text-[var(--color-charcoal)]">Women's Cut</p>
 							<p class="text-sm text-gray-500">Includes wash, cut, and style · 60 min</p>
 						</div>
-						<p class="font-semibold text-[var(--color-charcoal)]">$75+</p>
-					</div>
-					<div class="flex justify-between items-center border-b border-gray-200 pb-3">
+						<div class="flex items-center gap-3">
+							<p class="font-semibold text-[var(--color-charcoal)]">$75+</p>
+							<span class="text-sm text-blush-dark font-semibold">Book →</span>
+						</div>
+					</button>
+					<button 
+						type="button"
+						data-cal-link="alex-knight-dwybzq/men-s-haircut"
+						data-cal-namespace="men-s-haircut"
+						data-cal-config={{"layout":"month_view"}}
+						class="w-full text-left flex justify-between items-center border-b border-gray-200 pb-3 cursor-pointer hover:bg-gray-50 transition-colors px-2"
+					>
 						<div>
 							<p class="font-semibold text-[var(--color-charcoal)]">Men's Cut</p>
 							<p class="text-sm text-gray-500">Includes wash, cut, and style · 45 min</p>
 						</div>
 						<p class="font-semibold text-[var(--color-charcoal)]">$45+</p>
-					</div>
-					<div class="flex justify-between items-center border-b border-gray-200 pb-3">
+					</button>
+					<button 
+						type="button"
+						data-cal-link="alex-knight-dwybzq/bang-trim"
+						data-cal-namespace="bang-trim"
+						data-cal-config={{"layout":"month_view"}}
+						class="w-full text-left flex justify-between items-center border-b border-gray-200 pb-3 cursor-pointer hover:bg-gray-50 transition-colors px-2"
+					>
 						<div>
 							<p class="font-semibold text-[var(--color-charcoal)]">Bang Trim</p>
 							<p class="text-sm text-gray-500">Quick refresh · 15 min</p>
 						</div>
 						<p class="font-semibold text-[var(--color-charcoal)]">$15</p>
-					</div>
+					</button>
 				</div>
 				
 				<a 
