@@ -1,0 +1,39 @@
+/* Import Google Fonts first */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+/* Custom theme for Gen-Z chic salon aesthetic */
+@theme {
+	/* Color Palette: Soft pastels with bold accents */
+	--color-blush: #ffc5d9;
+	--color-blush-light: #ffe5ef;
+	--color-blush-dark: #ff9ec7;
+	
+	--color-sage: #a8c5a1;
+	--color-sage-light: #d4e5d0;
+	--color-sage-dark: #7fa078;
+	
+	--color-lavender: #d4c5f9;
+	--color-lavender-light: #ebe5fd;
+	--color-lavender-dark: #b89ff5;
+	
+	--color-charcoal: #2d2d2d;
+	--color-black: #1a1a1a;
+	
+	/* Typography */
+	--font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+	--font-display: 'Outfit', 'Inter', system-ui, sans-serif;
+}
+
+/* Global styles */
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--font-sans);
+	color: var(--color-charcoal);
+}
