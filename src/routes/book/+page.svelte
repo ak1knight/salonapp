@@ -1,3 +1,5 @@
+
+
 <svelte:head>
 	<title>Book Appointment - Studio Salon</title>
 	<meta name="description" content="Book your hair appointment at Studio Salon. Easy online booking for all services." />
@@ -43,30 +45,17 @@
 			</ul>
 		</div>
 		
-		<!-- Booking Widget Placeholder -->
-		<div class="rounded-3xl bg-gradient-to-br from-[var(--color-blush-light)] to-[var(--color-lavender-light)] p-12 text-center shadow-2xl">
-			<div class="text-8xl mb-6">📅</div>
-			<h2 class="font-display text-3xl font-bold text-[var(--color-charcoal)] mb-4">
-				Booking System Integration
-			</h2>
-			<p class="text-lg text-gray-700 mb-8 max-w-2xl mx-auto">
-				This is where your booking widget will be embedded (Calendly, Cal.com, or Acuity Scheduling). For now, please contact us directly to book your appointment.
-			</p>
-			<div class="flex flex-col gap-4 sm:flex-row sm:justify-center">
-				<a 
-					href="tel:+15551234567" 
-					class="rounded-full bg-[var(--color-charcoal)] px-8 py-4 text-lg font-semibold text-white hover:bg-[var(--color-blush-dark)] transition-all"
-				>
-					📞 Call (555) 123-4567
-				</a>
-				<a 
-					href="/contact" 
-					class="rounded-full border-2 border-[var(--color-charcoal)] bg-white px-8 py-4 text-lg font-semibold text-[var(--color-charcoal)] hover:bg-[var(--color-charcoal)] hover:text-white transition-all"
-				>
-					✉️ Send a Message
-				</a>
-			</div>
+		
+		<!-- Cal.com Booking Widget -->
+		<div class="rounded-3xl bg-white p-4 shadow-2xl border-2 border-gray-100">
+			<iframe 
+				src="https://cal.com/alex-knight-dwybzq"
+				class="w-full rounded-2xl"
+				style="min-height:700px;border:0"
+				title="Book an appointment"
+			></iframe>
 		</div>
+		
 		
 		<!-- Cancellation Policy -->
 		<div class="mt-12 rounded-2xl border-2 border-gray-200 p-8">
